@@ -57,11 +57,3 @@ uv run python src/benchmarks/tblite_wrapper.py \
 Add `--collaborative` to enable collaboration, or `--force-collab` to require
 one review pass. Run artifacts are written under `runs/`, which is intentionally
 ignored by Git.
-
-## Credentials
-
-No API keys belong in source files, command history committed to the repo, or
-configuration checked into Git. Use environment variables or your provider's
-credential store. If a real key was ever committed, revoke and rotate it even
-after deleting the file.
-
