@@ -1,0 +1,32 @@
+# Keep the repository focused on executable code and source.
+*
+!/.gitignore
+!/scripts/
+!/scripts/**
+!/src/
+!/src/**
+!/README.md
+!/COLLABORATION_FINDINGS.md
+!/pyproject.toml
+!/uv.lock
+
+# Local experiment output.
+/runs/
+
+# Separate Git repositories.
+/OpenThoughts-TBLite/
+/context-update/
+
+# Python bytecode caches.
+__pycache__/
+
+# Never commit local credentials or machine-specific environments.
+.env
+.env.*
+!.env.example
+.venv/
+*.pem
+*.key
+**/credentials*
+**/secrets/
+
